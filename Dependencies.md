@@ -14,9 +14,9 @@ geometry | Flex­i­ble and com­plete in­ter­face to doc­u­ment di­men­si
 Package | Description | CTAN
 ------- | ----------- | ----
 Crimson | Open Times New Roman alternative | [tex-archive/fonts/crimson](https://www.ctan.org/tex-archive/fonts/crimson)
-[Inconsolata](http://www.tug.dk/FontCatalogue/inconsolata/)¹ | Open programming font | [tex-archive/fonts/inconsolata](https://www.ctan.org/tex-archive/fonts/inconsolata)
+[Inconsolata](http://www.tug.dk/FontCatalogue/inconsolata/) [1] | Open programming font | [tex-archive/fonts/inconsolata](https://www.ctan.org/tex-archive/fonts/inconsolata)
 [ccicons](https://github.com/ummels/ccicons) | Creative Commons icons | [fonts/ccicons](tex-archive/https://www.ctan.org/tex-archive/fonts/ccicons)
 
 ...
 
-¹might switch to Fira Mono in a later release)
+- [1] might switch to Fira Mono in a later release
