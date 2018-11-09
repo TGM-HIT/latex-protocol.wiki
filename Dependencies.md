@@ -19,4 +19,6 @@ Crimson | Open Times New Roman alternative | [tex-archive/fonts/crimson](https:/
 
 ...
 
+---
+
 - [1] might switch to Fira Mono in a later release
